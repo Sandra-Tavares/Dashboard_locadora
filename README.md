@@ -1,5 +1,7 @@
 # Dashboard de Locadora de Veículos | Power BI
 
+![Visão geral do dashboard](dash_locadora.png)
+
 ## Objetivo
 Analisar faturamento, clientes e quilometragem de uma locadora de veículos.
 
@@ -26,8 +28,7 @@ Esse trabalho destaca competências em modelagem e integração de dados de múl
 - Terça-feira lidera o faturamento acumulado por dia da semana, com cerca de R$ 24 mil.
 
 ## Visualização e arquivos
-A captura do painel e os arquivos PBIX e Excel ainda precisam ser adicionados ao repositório. Antes da publicação, confirme que os dados de clientes e veículos são fictícios ou autorizados.
+A captura do painel está disponível neste README. Os arquivos PBIX e Excel ainda precisam ser adicionados ao repositório. Antes da publicação, confirme que os dados de clientes e veículos são fictícios ou autorizados.
 
 Os indicadores foram extraídos da captura fornecida; as medidas e a atualização do relatório não foram testadas.
 
-![Visão geral do dashboard](dash_locadora.png)
