@@ -7,6 +7,12 @@ Analisar faturamento, clientes e quilometragem de uma locadora de veículos.
 - Microsoft Power BI Desktop
 - Microsoft Excel
 
+## Modelagem de dados
+
+O projeto utiliza duas tabelas de origem em Excel: `CLIENTES.xlsx` e `LOCAÇÃO DE VEICULOS.xlsx`. A integração dessas tabelas no Power BI permite analisar conjuntamente informações de clientes e locações, relacionando indicadores de faturamento e quilometragem ao contexto dos clientes e veículos.
+
+Esse trabalho destaca competências em modelagem e integração de dados de múltiplas fontes. A chave de relacionamento, a cardinalidade e o método específico de união não foram verificados no modelo PBIX.
+
 ## Indicadores e recursos
 - Quantidade de clientes, média por KM e faturamento.
 - Faturamento anual, participação percentual por ano e faturamento por dia da semana.
