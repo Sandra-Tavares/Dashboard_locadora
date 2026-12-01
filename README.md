@@ -29,3 +29,5 @@ Esse trabalho destaca competências em modelagem e integração de dados de múl
 A captura do painel e os arquivos PBIX e Excel ainda precisam ser adicionados ao repositório. Antes da publicação, confirme que os dados de clientes e veículos são fictícios ou autorizados.
 
 Os indicadores foram extraídos da captura fornecida; as medidas e a atualização do relatório não foram testadas.
+
+![Visão geral do dashboard](dash_locadora.png)
